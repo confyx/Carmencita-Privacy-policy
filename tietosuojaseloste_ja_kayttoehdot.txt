@@ -1,0 +1,22 @@
+Tietosuojaseloste ja käyttöehdot – [Sovelluksen nimi]
+Päivitetty: 1.12.2026
+
+1. Rekisterinpitäjä / Kehittäjä
+- Kehittäjä: [Kehittäjän tai yrityksen nimi]
+- Sähköposti: [Sähköpostiosoitteesi]
+
+2. Tietojen kerääminen ja käyttö
+[Sovelluksen nimi] on kevyt purjehduspeli, joka on suunniteltu purjehduksen perusteiden oppimiseen. Tämä sovellus ei kerää, tallenna, jaa tai käsittele mitään käyttäjien henkilötietoja tai laitetietoja.
+- Sovellus toimii täysin ilman käyttäjätilejä.
+- Sovellus ei sisällä mainoksia, analytiikkaa eikä kolmannen osapuolen seurantatyökaluja.
+- Koska tietoja ei kerätä, mitään tietoja ei luovuteta ulkopuolisille tahoille.
+
+3. Käyttöoikeudet ja kaupallinen käyttö
+Sovellus on tarkoitettu yksinomaan henkilökohtaiseen, ei-kaupalliseen viihde- ja opetuskäyttöön. Sovelluksen tai sen sisällön käyttö kaupallisiin tarkoituksiin, jälleenmyynti, kopiointi tai jakelu ilman kehittäjän nimenomaista kirjallista lupaa on kielletty.
+
+4. Vastuuvapauslauseke
+Sovellus tarjotaan "sellaisena kuin se on" (as-is) ilman minkäänlaisia nimenomaisia tai oletettuja takuita. Kehittäjä ei vastaa mistään välittömistä, välillisistä, aineellisista tai aineettomista vahingoista, jotka aiheutuvat sovelluksen käytöstä tai sen toimimattomuudesta.
+- Huomautus purjehduksesta: Vaikka peli auttaa hahmottamaan purjehduksen perusteita, kyseessä on simulaatio ja viihdepeli. Sovellus ei korvaa virallista purjehduskoulutusta, merikarttoja eikä navigointivälineitä, eikä kehittäjä vastaa pelin perusteella tehdyistä päätöksistä vesillä.
+
+5. Muutokset tähän selosteeseen
+Kehittäjä pidättää oikeuden päivittää tätä selostetta tarvittaessa. Muutokset julkaistaan tällä samalla sivulla.

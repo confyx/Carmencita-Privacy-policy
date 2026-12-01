@@ -1,0 +1,22 @@
+Privacy Policy and Terms of Use – [App Name]
+Last updated: December 1, 2026
+
+1. Developer Contact Information
+- Developer: [Developer or Company Name]
+- Email: [Your Email Address]
+
+2. Data Collection and Usage
+[App Name] is a light sailing game designed to help players learn the basics of sailing. This application does not collect, store, share, or process any personal data or device information from its users.
+- No user accounts or registration are required.
+- The app contains no advertisements, analytics, or third-party tracking tools.
+- Since no data is collected, no data is shared with third parties.
+
+3. License and Commercial Use
+This application is intended solely for personal, non-commercial entertainment and educational purposes. Any commercial use, resale, copying, or redistribution of the application or its content without explicit written permission from the developer is strictly prohibited.
+
+4. Disclaimer of Liability
+The application is provided on an "as-is" and "as-available" basis without any warranties of any kind, either express or implied. To the fullest extent permitted by applicable law, the developer shall not be liable for any direct, indirect, incidental, consequential, material, or immaterial damages resulting from the use or inability to use the application.
+- Sailing Disclaimer: While this game helps illustrate the basic concepts of sailing, it is a simplified simulation intended for entertainment. It is not a substitute for official sailing instruction, nautical charts, or navigation equipment. The developer assumes no responsibility for real-world decisions made on the water based on this game.
+
+5. Changes to This Policy
+The developer reserves the right to update this policy as needed. Any changes will be posted on this page.
