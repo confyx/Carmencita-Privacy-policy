@@ -2,7 +2,7 @@ Privacy Policy and Terms of Use – Carmencita v0.1
 Last updated: December 1, 2026
 
 1. Developer Contact Information
-- Developer: Croppu
+- Developer: Jani Ruuth
 - Email: croppu@gmail.com
 2. Data Collection and Usage
 Carmencita v0.1 is a light sailing game designed to help players learn the basics of sailing. This application does not collect, store, share, or process any personal data or device information from its users.
