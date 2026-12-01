@@ -2,7 +2,7 @@ Tietosuojaseloste ja käyttöehdot – Carmencita v0.1
 Päivitetty: 1.12.2026
 
 1. Rekisterinpitäjä / Kehittäjä
-- Kehittäjä: Croppu
+- Kehittäjä: Jani Ruuth
 - Sähköposti: croppu@gmail.com
 
 2. Tietojen kerääminen ja käyttö
