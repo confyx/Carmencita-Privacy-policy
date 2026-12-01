@@ -1,12 +1,12 @@
-Tietosuojaseloste ja käyttöehdot – [Sovelluksen nimi]
+Tietosuojaseloste ja käyttöehdot – Carmencita v0.1
 Päivitetty: 1.12.2026
 
 1. Rekisterinpitäjä / Kehittäjä
-- Kehittäjä: [Kehittäjän tai yrityksen nimi]
-- Sähköposti: [Sähköpostiosoitteesi]
+- Kehittäjä: Croppu
+- Sähköposti: cropu@gmail.com
 
 2. Tietojen kerääminen ja käyttö
-[Sovelluksen nimi] on kevyt purjehduspeli, joka on suunniteltu purjehduksen perusteiden oppimiseen. Tämä sovellus ei kerää, tallenna, jaa tai käsittele mitään käyttäjien henkilötietoja tai laitetietoja.
+Carmencita v0.1 on kevyt purjehduspeli, joka on suunniteltu purjehduksen perusteiden oppimiseen. Tämä sovellus ei kerää, tallenna, jaa tai käsittele mitään käyttäjien henkilötietoja tai laitetietoja.
 - Sovellus toimii täysin ilman käyttäjätilejä.
 - Sovellus ei sisällä mainoksia, analytiikkaa eikä kolmannen osapuolen seurantatyökaluja.
 - Koska tietoja ei kerätä, mitään tietoja ei luovuteta ulkopuolisille tahoille.
