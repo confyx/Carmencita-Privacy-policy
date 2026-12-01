@@ -3,7 +3,7 @@ Päivitetty: 1.12.2026
 
 1. Rekisterinpitäjä / Kehittäjä
 - Kehittäjä: Croppu
-- Sähköposti: cropu@gmail.com
+- Sähköposti: croppu@gmail.com
 
 2. Tietojen kerääminen ja käyttö
 Carmencita v0.1 on kevyt purjehduspeli, joka on suunniteltu purjehduksen perusteiden oppimiseen. Tämä sovellus ei kerää, tallenna, jaa tai käsittele mitään käyttäjien henkilötietoja tai laitetietoja.
