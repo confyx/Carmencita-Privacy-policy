@@ -1,12 +1,11 @@
-Privacy Policy and Terms of Use – [App Name]
+Privacy Policy and Terms of Use – Carmencita v0.1
 Last updated: December 1, 2026
 
 1. Developer Contact Information
-- Developer: [Developer or Company Name]
-- Email: [Your Email Address]
-
+- Developer: Croppu
+- Email: croppu@gmail.com
 2. Data Collection and Usage
-[App Name] is a light sailing game designed to help players learn the basics of sailing. This application does not collect, store, share, or process any personal data or device information from its users.
+Carmencita v0.1 is a light sailing game designed to help players learn the basics of sailing. This application does not collect, store, share, or process any personal data or device information from its users.
 - No user accounts or registration are required.
 - The app contains no advertisements, analytics, or third-party tracking tools.
 - Since no data is collected, no data is shared with third parties.
