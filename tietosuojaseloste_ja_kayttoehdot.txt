@@ -1,22 +1,34 @@
-Tietosuojaseloste ja käyttöehdot – Carmencita v0.1
-Päivitetty: 1.12.2026
+TIETOSUOJASELOSTE JA KÄYTTÖEHDOT – CARMENCITA v1.2
+Päivitetty: 23.12.2026
 
-1. Rekisterinpitäjä / Kehittäjä
-- Kehittäjä: Jani Ruuth
-- Sähköposti: croppu@gmail.com
+1. Kehittäjät ja yhteystiedot
+
+Kehittäjät: Croppu (Jani Ruuth), Juha Kalojärvi ja Mika Reinikainen
+Yhteyshenkilö: Croppu (Jani Ruuth)
+Sähköposti: croppu@gmail.com
 
 2. Tietojen kerääminen ja käyttö
-Carmencita v0.1 on kevyt purjehduspeli, joka on suunniteltu purjehduksen perusteiden oppimiseen. Tämä sovellus ei kerää, tallenna, jaa tai käsittele mitään käyttäjien henkilötietoja tai laitetietoja.
+
+Carmencita v1.2 on kevyt purjehduspeli, joka on suunniteltu purjehduksen perusteiden oppimiseen. Tämä sovellus ei kerää, tallenna, jaa tai käsittele mitään käyttäjien henkilötietoja tai laitetietoja.
+
 - Sovellus toimii täysin ilman käyttäjätilejä.
 - Sovellus ei sisällä mainoksia, analytiikkaa eikä kolmannen osapuolen seurantatyökaluja.
 - Koska tietoja ei kerätä, mitään tietoja ei luovuteta ulkopuolisille tahoille.
+- Pelin ennätykset, merkit, asetukset ja tallennettu kisa säilytetään vain laitteella. Ne eivät lähde laitteelta, ja ne poistuvat, kun sovelluksen tiedot tyhjennetään tai sovellus poistetaan.
+- Sovellus käyttää ainoastaan laitteen värinää pelin tuntopalautteeseen. Värinän voi kytkeä pois pelin päävalikosta.
 
 3. Käyttöoikeudet ja kaupallinen käyttö
-Sovellus on tarkoitettu yksinomaan henkilökohtaiseen, ei-kaupalliseen viihde- ja opetuskäyttöön. Sovelluksen tai sen sisällön käyttö kaupallisiin tarkoituksiin, jälleenmyynti, kopiointi tai jakelu ilman kehittäjän nimenomaista kirjallista lupaa on kielletty.
+
+Sovellus on tarkoitettu yksinomaan henkilökohtaiseen, ei-kaupalliseen viihde- ja opetuskäyttöön. Sovelluksen tai sen sisällön käyttö kaupallisiin tarkoituksiin, jälleenmyynti, kopiointi tai jakelu ilman kehittäjien nimenomaista kirjallista lupaa on kielletty.
 
 4. Vastuuvapauslauseke
-Sovellus tarjotaan "sellaisena kuin se on" (as-is) ilman minkäänlaisia nimenomaisia tai oletettuja takuita. Kehittäjä ei vastaa mistään välittömistä, välillisistä, aineellisista tai aineettomista vahingoista, jotka aiheutuvat sovelluksen käytöstä tai sen toimimattomuudesta.
-- Huomautus purjehduksesta: Vaikka peli auttaa hahmottamaan purjehduksen perusteita, kyseessä on simulaatio ja viihdepeli. Sovellus ei korvaa virallista purjehduskoulutusta, merikarttoja eikä navigointivälineitä, eikä kehittäjä vastaa pelin perusteella tehdyistä päätöksistä vesillä.
+
+Sovellus tarjotaan "sellaisena kuin se on" (as-is) ilman minkäänlaisia nimenomaisia tai oletettuja takuita. Kehittäjät eivät vastaa mistään välittömistä, välillisistä, aineellisista tai aineettomista vahingoista, jotka aiheutuvat sovelluksen käytöstä tai sen toimimattomuudesta.
+
+- Huomautus purjehduksesta: Vaikka peli auttaa hahmottamaan purjehduksen perusteita, kyseessä on simulaatio ja viihdepeli. Sovellus ei korvaa virallista purjehduskoulutusta, merikarttoja eikä navigointivälineitä, eivätkä kehittäjät vastaa pelin perusteella tehdyistä päätöksistä vesillä.
 
 5. Muutokset tähän selosteeseen
-Kehittäjä pidättää oikeuden päivittää tätä selostetta tarvittaessa. Muutokset julkaistaan tällä samalla sivulla.
+
+Kehittäjät pidättävät oikeuden päivittää tätä selostetta tarvittaessa. Muutokset julkaistaan tällä samalla sivulla.
+
+© 2026 Croppu (Jani Ruuth), Juha Kalojärvi, Mika Reinikainen
